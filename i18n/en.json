@@ -1,0 +1,4 @@
+{
+  "tooltip.idle": "OBS Studio Rust — left: record · middle: repair preview · right: Studio HUD",
+  "tooltip.recording": "OBS Studio Rust — recording · left: stop · middle: repair · right: Studio HUD"
+}

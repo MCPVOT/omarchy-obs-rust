@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mcpvot.obs-rust",
+  "name": "OBS Rust",
+  "version": "0.1.0",
+  "author": "MCPVOT",
+  "license": "MIT",
+  "description": "OBS-Studio-Rust indicator: shows REC state and click-toggles recording (obs-rec)",
+  "repository": "https://github.com/MCPVOT/omarchy-obs-rust",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "OBS Rust",
+    "description": "OBS-Studio-Rust recording toggle with live REC state",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
